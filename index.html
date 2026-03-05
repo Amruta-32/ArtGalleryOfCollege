@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Image Gallery</title>
+      <link rel="stylesheet" href="style.css">
+      <script src="JSscript.js"></script>
+  </head>
+  <body  onload="funMove(); start1();displayBanner(); slideShow()">
+    <div id="bgpic">
+      <form id="a">
+        <h1 id="h" style="color:white; padding-bottom:40px; text-align: center;"></h1>
+        <center><span id="demo"></span></center>
+
+        <p id="p1">ART GALLERY OF GPA</p>
+        <center>
+          <img id="logo" src="image\art-logo.svg" width="100px" height="100px">
+        </center>
+      </form>
+    </div>
+  <section>
+    <div class="a">
+      <marquee behavior="scroll" direction="right" scrollamount="10" scrolldelay="3">
+        <h1 style=" margin:0; padding:0;" id="h11">GPA IMAGE GALLERY</h1>
+      </marquee>
+    </div>
+    <ul>
+      <li><a href="index.html">ARTS</a></li>
+      <li><a href="Departments.html">DEPARTMENTS</a></li>
+      <li><a href="Events.html">EVENTS</a></li>
+      <li style="float:right"><a href="Feedback.html">FEEDBACK</a></li>
+    </ul>
+  <table class="t1">
+     <tr>
+       <td><img src="image\image5.jpg" name="rotateBanner" class="t1" id="id1" onmouseover="over('id1')" onmouseout="out('id1')" onclick="open1(this.src);"><h3>Art by Isha Kulkarni - CO3I</h3></td>
+       <td><img src="image\image1.jpg" name="rotateBanner2" class="t1" id="id2" onmouseover="over('id2')"  onmouseout="out('id2')" onclick="open1(this.src);"><h3>Art by Amruta Wavdhane - CO5I</h3></td>
+       <td><img src="image\image10.jpg" name="rotateBanner3"   class="t1"  id="id3" onmouseover="over('id3')"  onmouseout="out('id3')" onclick="open1(this.src);"><h3>Art by Sarthak Amrute - EE</h3></td>
+       <td><img src="image\image22.jpg"  name="rotateBanner4"  class="t1" id="id4" onmouseover="over('id4')"  onmouseout="out('id4')" onclick="open1(this.src);"><h3>Art by Sadiya Shaikh - CO5I</h3></td>
+     </tr>
+   </table>
+   <table class="t2">
+     <tr>
+       <td><img src="image\image24.jpg" id="id6"  class="t2" onmouseover="over('id6')" onmouseout="out('id6')" onclick="open1(this.src);"><h3>Color Sketch</h3></td>
+       <td><img src="image\image29.jpg" id="id7"  class="t2" onmouseover="over('id7')" onmouseout="out('id7')" onclick="open1(this.src);"><h3>Pencil Sketch</h3></td>
+       <td><img src="image\image31.jpg" id="id8"   class="t2"onmouseover="over('id8')" onmouseout="out('id8')" onclick="open1(this.src);"><h3>Pastel Art</h3></td>
+     </tr>
+   </table>
+
+      <!-- <img src="image\art7.jpg" id="id17"  class="slide" onclick="open1(this.src);"><h3>Art Gallery of Electrical Department</h3> -->
+   <table class="t1">
+     <tr>
+       <td><img src="image\image3.jpg"  class="t1" id="id9"  onmouseover="over('id9')" onmouseout="out('id9')" onclick="open1(this.src);"><h3>Art by Sadiya Shaikh - CO5I</h3></td>
+       <td><img src="image\image11.jpg"  class="t1"id="id10"   onmouseover="over('id10')" onmouseout="out('id10')" onclick="open1(this.src);"><h3>Art by Sarthak Amrute - EE</h3></td>
+       <td><img src="image\image2.jpg"  class="t1"id="id11"  onmouseover="over('id11')" onmouseout="out('id11')" onclick="open1(this.src);"><h3>Art by Saurabh Bhusare - EE</h3></td>
+       <td><img src="image\image32.jpg" class="t1" id="id12"  onmouseover="over('id12')" onmouseout="out('id12')" onclick="open1(this.src);"><h3>Art by Sadiya Shaikh - CO</h3></td>
+     </tr>
+   </table>
+   <table class="t2">
+     <tr>
+       <td><img src="image\image23.jpg"  class="t2"  id="id13" onmouseover="over('id13')"  onmouseout="out('id13')" onclick="open1(this.src);"><h3></h3></td>
+       <td><img src="image\image30.jpg"  class="t2"  id="id15" onmouseover="over('id15')"  onmouseout="out('id15')" onclick="open1(this.src);"><h3></h3></td>
+       <td><img src="image\image28.jpg"  class="t2" id="id16" onmouseover="over('id16')"  onmouseout="out('id16')" onclick="open1(this.src);"><h3></h3></td>
+     </tr>
+   </table>
+   <table>
+     <tr>
+       <td><img src="image\art2.jpg" id="id19"  class="t3" onmouseover="over('id19')" onmouseout="out('id19')" onclick="open1(this.src);"><h3>ART GALLERY OF  COMPUTER DEPARTMENT</h3></td>
+       <td><img src="image\art5.jpg" id="id20"  class="t3" onmouseover="over('id20')" onmouseout="out('id20')" onclick="open1(this.src);"><h3>ARTS BY COMPUTER ENGINEERING'S STUDENT</h3></td>
+     </tr>
+   </table><hr>
+  </section>
+ </body>
+</html>
